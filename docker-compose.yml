@@ -1,0 +1,16 @@
+
+# Setup PostgreSQL with Docker
+
+
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: realestate_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: leads_db
+    ports:
+      - "5432:5432"
