@@ -1,4 +1,4 @@
-import { prisma } from "./src/config/db.js";
+import { prisma } from "../db/prismaClient.js";
 
 export const resolvers = {
   Query: {

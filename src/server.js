@@ -3,8 +3,8 @@ import cors from "cors";
 import bodyParser from "body-parser";
 import { ApolloServer } from "@apollo/server";
 import { expressMiddleware } from "@as-integrations/express5";
-import { typeDefs } from "./schema.js";
-import { resolvers } from "./resolvers.js";
+import { typeDefs } from "../src/schema/lead.schema.js";
+import { resolvers } from "../src/resolvers/lead.resolver.js";
 import dotenv from "dotenv";
 
 dotenv.config();
@@ -22,6 +22,6 @@ await server.start();
 
 app.use("/graphql", expressMiddleware(server));
 
-app.listen(4000, () => {
-  console.log("🚀 Server running at http://localhost:4000/graphql");
+app.listen(5001, () => {
+  console.log("🚀 Server running at http://localhost:5001/graphql");
 });
